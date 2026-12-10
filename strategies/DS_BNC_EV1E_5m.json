@@ -1,0 +1,40 @@
+{
+  "strategy_name": "DS_BNC_EV1E_5m",
+  "params": {
+    "roi": {
+      "0": 10
+    },
+    "stoploss": {
+      "stoploss": -0.45
+    },
+    "trailing": {
+      "trailing_stop": false,
+      "trailing_stop_positive": 0.01,
+      "trailing_stop_positive_offset": 0.0135,
+      "trailing_only_offset_is_reached": true
+    },
+    "max_open_trades": {
+      "max_open_trades": 5
+    },
+    "buy": {
+      "buy_cti_32": -0.61,
+      "buy_ema_high": 0.988,
+      "buy_ema_low": 0.981,
+      "buy_ewo": -2.652,
+      "buy_rsi": 35,
+      "buy_rsi_32": 34,
+      "buy_rsi_fast": 44,
+      "buy_rsi_fast_32": 31,
+      "buy_sma15_32": 0.983
+    },
+    "sell": {
+      "sell_deadfish_bb_factor": 1.174,
+      "sell_deadfish_bb_width": 0.336,
+      "sell_deadfish_profit": -0.142,
+      "sell_deadfish_volume_factor": 1.237,
+      "sell_fastx": 66
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-12-10 20:59:08.505200+00:00"
+}

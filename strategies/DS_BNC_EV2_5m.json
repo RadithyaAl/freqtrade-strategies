@@ -1,0 +1,53 @@
+{
+  "strategy_name": "DS_BNC_EV2_5m",
+  "params": {
+    "stoploss": {
+      "stoploss": -0.15
+    },
+    "trailing": {
+      "trailing_stop": false,
+      "trailing_stop_positive": null,
+      "trailing_stop_positive_offset": 0.0,
+      "trailing_only_offset_is_reached": false
+    },
+    "max_open_trades": {
+      "max_open_trades": 5
+    },
+    "buy": {
+      "buy_cti_32": -0.09,
+      "buy_ema_high": 1.048,
+      "buy_ema_low": 0.975,
+      "buy_ewo": -1.661,
+      "buy_max_drop_1h": 0.4,
+      "buy_max_range": 0.181,
+      "buy_min_quote_vol": 12145,
+      "buy_rsi": 39,
+      "buy_rsi_32": 18,
+      "buy_rsi_fast": 34,
+      "buy_rsi_fast_32": 59,
+      "buy_sma15_32": 0.923
+    },
+    "sell": {
+      "hard_stop": -0.15,
+      "sell_deadfish_bb_factor": 0.998,
+      "sell_deadfish_bb_width": 0.067,
+      "sell_deadfish_profit": -0.055,
+      "sell_deadfish_volume_factor": 1.801,
+      "sell_fastx": 51,
+      "sell_lock_dist": 0.003,
+      "sell_lock_profit": 0.058,
+      "sell_rescue_loss": -0.025,
+      "sell_rescue_min": 33,
+      "sell_time_stop": 1033,
+      "sell_trail": 0.002
+    },
+    "roi": {
+      "0": 0.112,
+      "40": 0.076,
+      "71": 0.012,
+      "103": 0
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-12-08 15:09:43.424921+00:00"
+}

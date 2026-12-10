@@ -1,0 +1,48 @@
+{
+  "strategy_name": "DS_SOS_5m",
+  "params": {
+    "roi": {
+      "0": 10
+    },
+    "stoploss": {
+      "stoploss": -0.2
+    },
+    "trailing": {
+      "trailing_stop": false,
+      "trailing_stop_positive": 0.001,
+      "trailing_stop_positive_offset": 0.016,
+      "trailing_only_offset_is_reached": true
+    },
+    "max_open_trades": {
+      "max_open_trades": 5
+    },
+    "buy": {
+      "base_nb_candles_buy": 4,
+      "ewo_high": 4.525,
+      "ewo_high_2": -1.812,
+      "ewo_low": -14.218,
+      "lookback_candles": 23,
+      "low_offset": 0.9,
+      "low_offset_2": 0.938,
+      "profit_threshold": 1.007,
+      "rsi_buy": 67,
+      "rsi_ewo2_max": 18,
+      "rsi_fast_buy": 41
+    },
+    "sell": {
+      "base_nb_candles_sell": 14,
+      "deadfish_ema_mult": 0.913,
+      "deadfish_hma_mult": 1.09,
+      "high_offset": 1.018,
+      "high_offset_2": 1.272,
+      "pHSL": -0.135,
+      "pPF_1": 0.012,
+      "pPF_2": 0.03,
+      "pSL_1": 0.011,
+      "pSL_2": 0.031,
+      "rsi_sell_min": 57
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-11-20 14:24:21.371171+00:00"
+}

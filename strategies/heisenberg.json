@@ -1,0 +1,33 @@
+{
+  "strategy_name": "heisenberg",
+  "params": {
+    "max_open_trades": {
+      "max_open_trades": 3
+    },
+    "buy": {
+      "mfi_buy": 70,
+      "rsi_buy": 71
+    },
+    "sell": {
+      "mfi_sell": 21,
+      "rsi_sell": 7
+    },
+    "roi": {
+      "0": 0.147,
+      "21": 0.034,
+      "32": 0.019,
+      "130": 0
+    },
+    "stoploss": {
+      "stoploss": -0.338
+    },
+    "trailing": {
+      "trailing_stop": true,
+      "trailing_stop_positive": 0.181,
+      "trailing_stop_positive_offset": 0.211,
+      "trailing_only_offset_is_reached": false
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-11-10 15:03:37.824507+00:00"
+}

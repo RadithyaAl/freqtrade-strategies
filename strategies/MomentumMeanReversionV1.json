@@ -1,0 +1,43 @@
+{
+  "strategy_name": "MomentumMeanReversionV1",
+  "params": {
+    "roi": {
+      "0": 0.12,
+      "30": 0.05,
+      "60": 0.02,
+      "120": 0.01,
+      "240": 0.005,
+      "480": 0.0
+    },
+    "stoploss": {
+      "stoploss": -0.28
+    },
+    "trailing": {
+      "trailing_stop": true,
+      "trailing_stop_positive": 0.009,
+      "trailing_stop_positive_offset": 0.026,
+      "trailing_only_offset_is_reached": true
+    },
+    "max_open_trades": {
+      "max_open_trades": 5
+    },
+    "buy": {
+      "buy_cti_thresh": 0.44,
+      "buy_cti_thresh_alt": 0.38,
+      "buy_rsi_fast": 69,
+      "buy_rsi_fast_alt": 40,
+      "buy_rsi_main": 26,
+      "buy_rsi_main_alt": 50,
+      "buy_sma_ratio": 0.926,
+      "buy_sma_ratio_alt": 0.9
+    },
+    "sell": {
+      "sell_cci_high": 157,
+      "sell_cci_loss_level": 214,
+      "sell_cci_loss_profit": -0.25,
+      "sell_fastk_thresh": 76
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-12-10 09:17:04.440511+00:00"
+}

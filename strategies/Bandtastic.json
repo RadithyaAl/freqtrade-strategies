@@ -1,0 +1,45 @@
+{
+  "strategy_name": "Bandtastic",
+  "params": {
+    "roi": {
+      "0": 0.202,
+      "105": 0.069,
+      "238": 0.021,
+      "524": 0
+    },
+    "stoploss": {
+      "stoploss": -0.229
+    },
+    "trailing": {
+      "trailing_stop": true,
+      "trailing_stop_positive": 0.01,
+      "trailing_stop_positive_offset": 0.058,
+      "trailing_only_offset_is_reached": false
+    },
+    "max_open_trades": {
+      "max_open_trades": 5
+    },
+    "buy": {
+      "buy_ema_enabled": true,
+      "buy_fastema": 209,
+      "buy_mfi": 25,
+      "buy_mfi_enabled": true,
+      "buy_rsi": 36,
+      "buy_rsi_enabled": true,
+      "buy_slowema": 116,
+      "buy_trigger": "bb_lower4"
+    },
+    "sell": {
+      "sell_ema_enabled": false,
+      "sell_fastema": 279,
+      "sell_mfi": 42,
+      "sell_mfi_enabled": true,
+      "sell_rsi": 57,
+      "sell_rsi_enabled": false,
+      "sell_slowema": 172,
+      "sell_trigger": "sell-bb_upper1"
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-12-10 15:59:36.561036+00:00"
+}

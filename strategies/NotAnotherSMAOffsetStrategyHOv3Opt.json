@@ -1,0 +1,41 @@
+{
+  "strategy_name": "NotAnotherSMAOffsetStrategyHOv3Opt",
+  "params": {
+    "max_open_trades": {
+      "max_open_trades": 5
+    },
+    "buy": {
+      "base_nb_candles_buy": 18,
+      "ewo_high": 3.364,
+      "ewo_high_2": -1.331,
+      "ewo_low": -9.289,
+      "low_offset": 0.949,
+      "low_offset_2": 0.97,
+      "rsi_buy": 60,
+      "rsi_buy_2": 31,
+      "rsi_fast_buy": 50
+    },
+    "sell": {
+      "base_nb_candles_sell": 20,
+      "high_offset": 0.967,
+      "high_offset_2": 0.998
+    },
+    "roi": {
+      "0": 0.228,
+      "20": 0.086,
+      "61": 0.026,
+      "75": 0
+    },
+    "stoploss": {
+      "stoploss": -0.257
+    },
+    "trailing": {
+      "trailing_stop": true,
+      "trailing_stop_positive": 0.235,
+      "trailing_stop_positive_offset": 0.247,
+      "trailing_only_offset_is_reached": true
+    }
+  },
+  "ft_stratparam_v": 1,
+  "export_time": "2026-12-05 14:42:05.646509+00:00"
+}
